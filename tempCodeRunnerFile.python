@@ -1,0 +1,19 @@
+
+userName = input("Enter your Name: ")
+print("Hello", userName)
+
+
+Amount = 50000
+print(f"You have a certain amount of Rs {Amount}")
+
+print(" deposit / withdraw")
+trans_type = input("Enter transaction type: ")
+
+trans_amt = int(input("Enter amount: "))
+
+is_deposit = trans_type == "deposit"    
+is_withdraw = trans_type == "withdraw"  
+
+
+Update_Amount = Amount + (is_deposit * trans_amt) - (is_withdraw * trans_amt)
+print(f"Transaction done. Updated Balance: Rs {Update_Amount}")
